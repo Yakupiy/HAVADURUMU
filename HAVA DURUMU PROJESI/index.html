@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hava Durumu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-container">
+        <h1>Hava Durumu</h1>
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Şehir adı girin...">
+            <button onclick="getWeather()">Ara</button>
+        </div>
+        
+        <div id="weatherInfo">
+            <h2 id="location"></h2>
+            <div id="temperature"></div>
+            <div id="description"></div>
+            <div id="details">
+                <p id="feelsLike"></p>
+                <p id="humidity"></p>
+                <p id="wind"></p>
+            </div>
+            <div id="lastUpdate"></div>
+        </div>
+        
+        <div id="error" style="display: none; color: red;"></div>
+    </div>
+
+    <script src="weather.js"></script>
+</body>
+</html>

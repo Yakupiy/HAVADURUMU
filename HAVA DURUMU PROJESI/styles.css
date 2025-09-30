@@ -1,0 +1,158 @@
+/* Ana stiller */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #00b4db, #0083b0);
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    max-width: 400px;
+    width: 100%;
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+/* Arama bölümü */
+.search {
+    margin-bottom: 25px;
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0083b0;
+}
+
+button {
+    padding: 12px 25px;
+    background: #0083b0;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #00b4db;
+    transform: scale(1.05);
+}
+
+/* Hava durumu bilgileri */
+.weather-info {
+    text-align: center;
+}
+
+.city-name {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.temp {
+    font-size: 52px;
+    font-weight: bold;
+    color: #0083b0;
+    margin: 20px 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.condition {
+    font-size: 22px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* Detay kartları */
+.details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding-top: 25px;
+    border-top: 2px solid #eee;
+}
+
+.detail-item {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0, 131, 176, 0.05);
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.detail-item:hover {
+    transform: scale(1.05);
+}
+
+.detail-label {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.detail-value {
+    color: #333;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Hata mesajları */
+.error {
+    color: #ff3333;
+    text-align: center;
+    padding: 10px;
+    margin: 10px 0;
+    background: rgba(255, 51, 51, 0.1);
+    border-radius: 8px;
+    display: none;
+}
+
+/* Responsive tasarım */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    .temp {
+        font-size: 42px;
+    }
+
+    .city-name {
+        font-size: 24px;
+    }
+
+    .details {
+        gap: 15px;
+    }
+
+    .detail-value {
+        font-size: 18px;
+    }
+}

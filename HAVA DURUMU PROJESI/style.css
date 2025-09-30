@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    transition: background-image 0.5s ease-in-out;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f2f5;
+}
+
+.weather-container {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.search-box {
+    margin-bottom: 2rem;
+}
+
+input {
+    padding: 10px;
+    width: 70%;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+#weatherInfo {
+    margin-top: 2rem;
+}
+
+#location {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+#temperature {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #2196F3;
+    margin-bottom: 1rem;
+}
+
+#description {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+#details {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+#details p {
+    color: #555;
+}
+
+#lastUpdate {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+#error {
+    color: #ff0000;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+/* Hava durumuna göre arka plan resimleri */
+body.sunny {
+    background-image: url('images/sunny.jpg');
+}
+
+body.cloudy {
+    background-image: url('images/cloudy.jpg');
+}
+
+body.rainy {
+    background-image: url('images/rainy.jpg');
+}
+
+body.snowy {
+    background-image: url('images/snowy.jpg');
+}
+
+body.storm {
+    background-image: url('images/storm.jpg');
+}
